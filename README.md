@@ -1,6 +1,7 @@
 # Sistema de Reservas de Salas e Recursos (PostgreSQL + Python)
 ## Alunos: 
 Artie Gomes da Silva - 20240037165
+
 Laís Viana de Azevedo Melo - 20240037343
 
 ---

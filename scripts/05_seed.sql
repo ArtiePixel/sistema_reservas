@@ -1,6 +1,6 @@
 INSERT INTO usuario (nome, email, matricula_ou_nif)
 SELECT 'Usuário ' || i,
-       'user' || i || '@instituicao.edu.br',
+       'user' || i || '@ufpb.br',
        'MAT2026' || LPAD(i::TEXT, 4, '0')
 FROM generate_series(1, 10) AS i;
 

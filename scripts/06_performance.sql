@@ -4,7 +4,7 @@ DROP INDEX IF EXISTS idx_reserva_usuario_status;
 
 ANALYZE reserva;
 
--- 1. ANTES DO ÍNDICE (Rode e tire print: vai mostrar "Seq Scan on reserva")
+-- 1. ANTES DO ÍNDICE 
 EXPLAIN ANALYZE
 SELECT * FROM reserva
 WHERE lower(periodo) >= '2025-02-15 08:00:00-03'
@@ -16,7 +16,7 @@ CREATE INDEX idx_reserva_usuario_status ON reserva(id_usuario, status);
 
 ANALYZE reserva;
 
--- 3. DEPOIS DO ÍNDICE (Rode e tire print: vai mostrar "Index Scan using idx_reserva_periodo_lower")
+-- 3. DEPOIS DO ÍNDICE 
 EXPLAIN ANALYZE
 SELECT * FROM reserva
 WHERE lower(periodo) >= '2025-02-15 08:00:00-03'
